@@ -1,15 +1,19 @@
 class Solution {
     public void reverseArray(int arr[]) {
-        int left = 0;
-        int right = arr.length - 1;
+        // code here
 
-        while (left < right) {
-            int temp = arr[left];
-            arr[left] = arr[right];
-            arr[right] = temp;
+        //reverse array code
+        //we use two pointers for it left and right 
+        int left=0;
+        int right=arr.length-1;
 
-            left++;
-            right--;
+        while(left<right){
+            int temp =arr[right];
+             arr[right] = arr[left];
+             arr[left] = temp;
+           left++;
+           right--;
         }
+
     }
 }
