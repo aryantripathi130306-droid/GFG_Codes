@@ -15,7 +15,7 @@ class Solution {
             }
         }
 
-        // Reverse to restore original left-to-right order
+        // Restore original left-to-right order
         Collections.reverse(result);
         return result;
     }
